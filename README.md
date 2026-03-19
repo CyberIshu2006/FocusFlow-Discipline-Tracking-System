@@ -19,6 +19,7 @@ I wanted to build something that:
 * Enforces **discipline (penalty system)**
 * Shows **progress (daily analytics)**
 
+
 ## ⚙️ Features
 
 ### 🧠 Task-Driven Focus
@@ -27,11 +28,13 @@ I wanted to build something that:
 * Clear objective → better execution
 * Task resets after completion
 
+
 ### ⏱ Focus Timer (Pomodoro-based)
 
 * 25-minute deep work sessions
 * Visual circular progress indicator
 * Start / Pause / Reset controls
+
 
 ### 📊 Discipline Analytics
 
@@ -68,6 +71,7 @@ I wanted to build something that:
 * JavaScript (Vanilla)
 * LocalStorage (for persistence)
 
+
 ## 📌 Current Limitations
 
 * No backend (data stored locally)
@@ -81,6 +85,8 @@ I wanted to build something that:
 * Task history tracking
 * Backend integration (user accounts)
 * AI-based productivity insights
+
+
 ## 💭 Final Thoughts
 
 This is an attempt to move beyond a basic timer and explore how **small design choices can influence discipline and consistency**.

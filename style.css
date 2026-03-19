@@ -1,0 +1,200 @@
+/* RESET */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #020617, #0f172a);
+    color: white;
+}
+
+/* CENTER */
+.app {
+    min-height: 100vh;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* LOGO */
+.logo {
+    font-size: 50px;
+    color: #22d3ee;
+    text-shadow: 0 0 25px #22d3ee;
+}
+
+/* SUBTITLE */
+.subtitle {
+    color: #94a3b8;
+    margin-bottom: 40px;
+}
+
+/* CARD (GLASS EFFECT) */
+.card {
+    backdrop-filter: blur(15px);
+    background: rgba(255, 255, 255, 0.05);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 40px rgba(0,255,255,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+
+/* BUTTONS */
+.buttons button {
+    margin: 10px;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #22d3ee, #06b6d4);
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.buttons button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #22d3ee;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.stat-box {
+    background: rgba(255,255,255,0.05);
+    padding: 15px 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.stat-box h3 {
+    margin: 5px 0 0;
+}
+/* TIMER CONTAINER */
+.timer-container {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    margin: auto;
+}
+
+/* TIMER TEXT CENTER */
+#timer {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 40px;
+}
+
+/* SVG RING */
+.progress-ring {
+    transform: rotate(-90deg);
+}
+
+.progress-bg {
+    fill: transparent;
+    stroke: rgba(255,255,255,0.1);
+    stroke-width: 10;
+}
+
+.progress-ring-circle {
+    fill: transparent;
+    stroke: #22d3ee;
+    stroke-width: 10;
+    stroke-linecap: round;
+    transition: stroke-dashoffset 1s linear;
+}
+.challenge-box, .level-box {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #22d3ee;
+}
+
+.message-box {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 10px;
+    font-size: 14px;
+    color: #94a3b8;
+}
+/* FOCUS BUTTON */
+#focusBtn {
+    margin-top: 10px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 10px;
+    background: #f43f5e;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#focusBtn:hover {
+    box-shadow: 0 0 15px #f43f5e;
+}
+
+/* FOCUS MODE STYLE */
+.focus-mode .logo,
+.focus-mode .subtitle,
+.focus-mode .stats,
+.focus-mode .streak-box,
+.focus-mode .challenge-box,
+.focus-mode .level-box,
+.focus-mode .message-box {
+    display: none;
+}
+
+.focus-mode .card {
+    transform: scale(1.2);
+}
+.streak-box,
+.challenge-box,
+.level-box,
+.message-box {
+    text-align: center;
+    width: 250px;
+}
+.card:active {
+    box-shadow: 0 0 60px rgba(34, 211, 238, 0.4);
+}
+.task-box {
+    margin-bottom: 20px;
+}
+
+.task-box input {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    width: 200px;
+}
+
+.task-box button {
+    padding: 10px 15px;
+    margin-left: 10px;
+    background: #22d3ee;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.current-task {
+    margin-bottom: 20px;
+    color: #22d3ee;
+}
+.analytics-box {
+    margin-top: 20px;
+    font-size: 16px;
+    color: #22d3ee;
+}

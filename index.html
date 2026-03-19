@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FocusFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <h1 class="logo">⏳ FocusFlow</h1>
+    <p class="subtitle">Deep Work. No Distractions.</p>
+    <div class="task-box">
+    <input type="text" id="taskInput" placeholder="Enter your focus task...">
+    <button onclick="setTask()">Set Task</button>
+</div>
+
+<div class="current-task">
+    🧠 Current Task: <span id="currentTask">None</span>
+</div>
+
+    <div class="card">
+
+        <div class="timer-container">
+    <svg class="progress-ring" width="200" height="200">
+        <circle
+            class="progress-bg"
+            cx="100"
+            cy="100"
+            r="90"
+        />
+        <circle
+            class="progress-ring-circle"
+            cx="100"
+            cy="100"
+            r="90"
+        />
+    </svg>
+
+    <div id="timer">25:00</div>
+</div>
+
+        <div class="buttons">
+            <button id="startPauseBtn" onclick="toggleTimer()">Start</button>
+            <button onclick="resetTimer()">Reset</button>
+            <button onclick="toggleFocusMode()" id="focusBtn">Enter Focus Mode</button>
+        </div>
+
+    </div>
+
+    <div class="stats">
+        <div class="stat-box">
+            <p>Sessions</p>
+            <h3 id="sessions">0</h3>
+        </div>
+        <div class="analytics-box">
+    📊 Today Focus: <span id="todayTime">0</span> mins <br>
+    ✅ Sessions Today: <span id="todaySessions">0</span>
+</div>
+        <div class="stat-box">
+            <p>Score</p>
+            <h3 id="score">0</h3>
+        </div>
+    </div>
+<div class="streak-box">
+    🔥 Streak: <span id="streak">0</span> days
+</div>
+
+<div class="challenge-box">
+    🎯 Today's Goal: <span id="dailyGoal">2</span> sessions
+</div>
+
+<div class="level-box">
+    🏆 Level: <span id="level">Beginner</span>
+</div>
+
+<div class="message-box" id="messageBox">
+    Stay focused. You're building discipline.
+</div>
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
